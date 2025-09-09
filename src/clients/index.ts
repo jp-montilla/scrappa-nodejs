@@ -1,0 +1,1 @@
+export { GoogleMapsClient } from './GoogleMapsClient';

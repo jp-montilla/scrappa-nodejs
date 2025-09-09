@@ -1,0 +1,36 @@
+{
+  "name": "scrappa-nodejs-prod",
+  "version": "1.0.0",
+  "description": "Production-ready Node.js client for the Scrappa API - Google Maps advanced search",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/index.js",
+    "dev:run": "ts-node src/index.ts",
+    "example": "npm run build && node example.js"
+  },
+  "keywords": [
+    "scrappa",
+    "google-maps",
+    "api-client",
+    "scraping",
+    "nodejs",
+    "typescript"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.11.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.3.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2"
+  },
+  "files": [
+    "dist/**/*",
+    "README.md"
+  ]
+}
